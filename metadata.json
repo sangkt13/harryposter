@@ -1,0 +1,6 @@
+{
+  "name": "Đũa Phép Cổ Tự",
+  "description": "Trò chơi đấu pháp 3D lấy cảm hứng từ thế giới phù thủy với điều khiển chuyển động Joy-Con và góc nhìn thứ nhất hoặc thứ ba.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
